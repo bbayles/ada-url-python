@@ -49,6 +49,9 @@ jobs:
     - name: Check docs
       run: |
         make docs
+    - name: Check package
+      run: |
+        make check_package
 
   freebsd:
     runs-on: ubuntu-latest

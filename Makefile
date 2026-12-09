@@ -42,4 +42,7 @@ clean:
 .PHONY: package
 package:
 	python -m build --no-isolation
+
+.PHONY: check_package
+check_package:
 	twine check dist/*
