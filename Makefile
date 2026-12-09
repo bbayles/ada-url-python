@@ -2,6 +2,10 @@
 requirements:
 	python -m pip install -U -r requirements/development.txt ${req_args}
 
+.PHONY: run_requirements
+run_requirements:
+	python -m pip install -U -r requirements/base.txt ${req_args}
+
 .PHONY: check
 check:
 	ruff check .
