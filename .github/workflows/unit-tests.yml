@@ -50,9 +50,6 @@ jobs:
       run: |
         make docs
 
-  # No FreeBSD wheels are published, so users there build from the
-  # sdist. Test that path, from outside the source tree, so the tests
-  # import the installed package.
   freebsd:
     runs-on: ubuntu-latest
 
@@ -66,7 +63,9 @@ jobs:
         copyback: false
         prepare: |
           pkg install -y python3 libffi pkgconf
+          python3 -m venv /tmp/venv
         run: |
+          export PATH="/tmp/venv/bin:$PATH"
           make requirements
           make package
           pip install -e .
