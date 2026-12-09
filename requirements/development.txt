@@ -1,6 +1,5 @@
 ruff
 Sphinx
-twine
 wheel
 
 -r test.txt

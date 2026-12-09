@@ -4,5 +4,6 @@ setuptools>=83.0.0
 packaging>=26.2
 urllib3
 wheel
+twine
 
 -r base.txt
